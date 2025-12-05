@@ -1,0 +1,53 @@
+[user]
+	name = mkorsback
+	email = mkorsback@users.noreply.github.com
+[core]
+	excludesfile = ~/.gitignore_global
+	editor = code --wait --new-window
+[init]
+	defaultBranch = main
+[credential]
+	helper = osxkeychain
+[help]
+	autocorrect = 1
+[merge]
+	tool = vscode
+	conflictstyle = diff3
+[mergetool]
+	keepBackup = false
+[mergetool "vscode"]
+	cmd = code --wait $MERGED
+[rerere]
+	enabled = true
+[fetch]
+	prune = true
+[pull]
+	rebase = true
+	ff = only
+[push]
+	default = upstream
+	autoSetupRemote = true
+[alias]
+  cb = checkout -b
+	co = checkout
+	ci = commit
+	st = status
+	br = branch
+	sw = switch
+	ll = log --oneline --graph --decorate -n 20
+	lg = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' -n 20
+[color]
+	ui = auto
+[color "branch"]
+	current = yellow reverse
+	local = yellow
+	remote = green
+[color "diff"]
+	meta = yellow bold
+	frag = magenta bold
+	old = red
+	new = green
+[color "status"]
+	added = green
+	changed = yellow
+	untracked = cyan
